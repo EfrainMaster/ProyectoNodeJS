@@ -41,6 +41,10 @@ node index.js
 npm run dev
 ```
 
+## Despliegue
+
+- La API también está desplegada en `https://proyecto-node-js-jet.vercel.app`. Puedes usar ese dominio en lugar de `http://localhost:3001`; las mismas rutas y ejemplos indicados arriba funcionan exactamente igual con ese enlace.
+
 ## Endpoints
 
 - GET `/api/products` — Devuelve todos los productos.
